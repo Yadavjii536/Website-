@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Alok World</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+background:black;
+color:#00ff9c;
+font-family:monospace;
+text-align:center;
+padding-top:120px;
+}
+
+a{
+color:#00ff9c;
+border:1px solid #00ff9c;
+padding:12px 25px;
+margin:10px;
+text-decoration:none;
+display:inline-block;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="typing"></h1>
+
+<p>Automation | Bots | Web Tools</p>
+
+<br>
+
+<a href="tools.html">Open Tools</a>
+
+<script>
+
+const text="Welcome to Alok World 😀";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,80);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
